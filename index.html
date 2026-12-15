@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raiyan Edits – Video editing for creators and brands</title>
+<meta name="claude:search" content="Landing page for Raiyan Edits, a freelance video editing service. Shows a video-editor timeline hero, services (short-form reels, YouTube edits, motion graphics and subtitles, agency promos), a four-step process, sample work placeholders and a brief builder that opens a prefilled email. Similar to a freelancer or studio services page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ECE9F5; --panel:#DDD8EE; --ink:#1B1537; --muted:#54507A; --line:#C4BEDF;
+  --violet:#6C4DFF; --orange:#FF8A3D; --teal:#1FA896; --gold:#F2C94C;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#17122E; --panel:#241D47; --ink:#EEEBFA; --muted:#A9A3D1; --line:#3A3266; --violet:#8F78FF; --orange:#FF9D5C; --teal:#3CC4B1; --gold:#F5D468; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#17122E; --panel:#241D47; --ink:#EEEBFA; --muted:#A9A3D1; --line:#3A3266; --violet:#8F78FF; --orange:#FF9D5C; --teal:#3CC4B1; --gold:#F5D468; color-scheme:dark;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6}
+h1,h2,h3{font-family:"Syne","DM Sans",system-ui,sans-serif;margin:0;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0}
+.brand{font-family:"Syne",sans-serif;font-weight:800;font-size:1.25rem;text-decoration:none}
+nav a{margin-left:1.4rem;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:.7rem 1.4rem;border-radius:.4rem;font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--ink);cursor:pointer}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn.fill:hover{background:var(--violet);border-color:var(--violet);color:#fff}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--panel)}
+.hero{padding:3rem 0 1rem}
+.hero h1{font-size:clamp(2.7rem,8.4vw,6rem);font-weight:800;max-width:13ch}
+.hero p.lead{max-width:34rem;color:var(--muted);font-size:1.2rem;margin:1.25rem 0 1.75rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+/* timeline */
+.tl{margin-top:3rem;background:var(--panel);border-radius:.6rem;padding:1rem;position:relative;overflow:hidden}
+.ruler{height:1.2rem;border-bottom:1px solid var(--line);margin-bottom:.6rem;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 5%);opacity:.9}
+.track{display:flex;align-items:center;gap:.8rem;margin:.4rem 0}
+.track b{flex:0 0 2.2rem;font-size:.8rem;color:var(--muted)}
+.lane{position:relative;flex:1;height:2.4rem}
+.clip{position:absolute;top:0;height:100%;border-radius:.3rem;padding:.4rem .6rem;font-size:.85rem;font-weight:700;color:#14102B;overflow:hidden;white-space:nowrap}
+.wave{display:flex;align-items:center;gap:2px;height:100%;border-radius:.3rem;background:color-mix(in srgb,var(--teal) 25%,transparent);padding:0 .3rem;overflow:hidden}
+.wave i{flex:1;min-width:2px;background:var(--teal);border-radius:2px}
+.head{position:absolute;top:.6rem;bottom:.6rem;left:3.8rem;width:2px;background:var(--orange);animation:scrub 5s cubic-bezier(.5,0,.3,1) .4s forwards}
+.head::before{content:"";position:absolute;top:-4px;left:-5px;border:6px solid transparent;border-top-color:var(--orange);border-bottom:0}
+@keyframes scrub{to{left:calc(100% - 1.2rem)}}
+@media (prefers-reduced-motion:reduce){.head{animation:none;left:55%}}
+section{padding:4.5rem 0 0}
+h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800}
+.sub{color:var(--muted);max-width:36rem;margin:.7rem 0 0}
+.svc{margin-top:2rem;border-top:2px solid var(--ink)}
+.svc div{display:grid;grid-template-columns:minmax(10rem,18rem) 1fr;gap:1rem 2rem;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:1.4rem;font-weight:800}
+.svc p{margin:0;color:var(--muted);max-width:38rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem;margin-top:2rem;counter-reset:s;padding:0;list-style:none}
+.steps li{counter-increment:s;border-left:4px solid var(--violet);padding-left:1rem}
+.steps li:nth-child(2){border-color:var(--orange)}.steps li:nth-child(3){border-color:var(--teal)}.steps li:nth-child(4){border-color:var(--gold)}
+.steps li::before{content:"Step " counter(s);display:block;font-size:.85rem;color:var(--muted);font-weight:700}
+.steps h3{font-size:1.2rem;margin:.2rem 0 .3rem}
+.steps p{margin:0;color:var(--muted)}
+.work{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:flex-end;margin-top:2rem}
+.frame{border-radius:.5rem;display:flex;align-items:flex-end;padding:.8rem;font-weight:700;color:#14102B}
+.frame.h{width:min(100%,26rem);aspect-ratio:16/9}
+.frame.v{width:12rem;aspect-ratio:9/16}
+.frame small{display:block;font-weight:500}
+.frame{border:0;font:inherit;font-weight:700;cursor:pointer;text-align:left;position:relative}
+.frame:hover{filter:brightness(1.07)}
+.frame .play{position:absolute;top:.8rem;right:.8rem;width:2.4rem;height:2.4rem;border-radius:50%;background:rgba(20,16,43,.85);color:#fff;display:grid;place-items:center;font-size:.9rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.tabs button{font:inherit;font-weight:700;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:.5rem 1.1rem;border-radius:2rem;cursor:pointer;min-height:44px}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.empty{color:var(--muted);margin:0}
+dialog#player{width:min(56rem,94vw);border:0;border-radius:.6rem;padding:1rem;background:var(--bg);color:var(--ink)}
+dialog#player::backdrop{background:rgba(10,8,25,.75)}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.8rem}
+.ph h3{font-size:1.2rem}
+.pf{width:100%;aspect-ratio:16/9;border:0;border-radius:.4rem;background:var(--panel)}
+.po{display:inline-block;margin-top:.7rem;font-weight:700}
+.folder{width:100%;height:34rem;border:0;border-radius:.5rem;background:var(--panel)}
+.admin{margin-top:1.2rem}
+.admin p{margin:.6rem 0 0}
+.brief{margin-top:2rem;background:var(--panel);border-radius:.6rem;padding:1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.2rem;align-items:end}
+.brief label{display:block;font-weight:700;font-size:.95rem;margin-bottom:.35rem}
+.brief select,.brief input{width:100%;font:inherit;padding:.65rem .7rem;border-radius:.35rem;border:2px solid var(--ink);background:var(--bg);color:var(--ink);min-height:46px}
+footer{margin-top:5rem;padding:2rem 0 3rem;border-top:2px solid var(--ink);color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+@media (max-width:40rem){.svc div{grid-template-columns:1fr}nav a{margin-left:.9rem}.frame.v{width:9rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top">Raiyan Edits</a>
+    <nav><a href="#services">Services</a><a href="#work">Work</a><a href="#brief">Get a quote</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>Videos people watch to the end.</h1>
+      <p class="lead">Freelance video editing for creators, agencies and small brands. Reels, YouTube edits, motion graphics and subtitles in Bangla and English.</p>
+      <div class="cta"><a class="btn fill" href="#brief">Get a quote</a><a class="btn line" href="#work">See sample work</a></div>
+
+      <div class="tl" aria-hidden="true">
+        <div class="ruler"></div>
+        <div class="track"><b>V2</b><div class="lane">
+          <span class="clip" style="left:8%;width:22%;background:var(--gold)">Title</span>
+          <span class="clip" style="left:46%;width:18%;background:var(--orange)">Subtitles</span>
+          <span class="clip" style="left:74%;width:20%;background:var(--gold)">End card</span></div></div>
+        <div class="track"><b>V1</b><div class="lane">
+          <span class="clip" style="left:0;width:34%;background:var(--violet);color:#fff">Hook</span>
+          <span class="clip" style="left:35%;width:38%;background:var(--violet);color:#fff">Main story</span>
+          <span class="clip" style="left:74%;width:26%;background:var(--violet);color:#fff">Call to action</span></div></div>
+        <div class="track"><b>A1</b><div class="lane"><div class="wave" id="wave"></div></div></div>
+        <span class="head"></span>
+      </div>
+    </div>
+
+    <section id="services">
+      <h2>What I edit</h2>
+      <div class="svc">
+        <div><h3>Short-form reels</h3><p>Vertical edits for Reels, TikTok and Shorts with fast hooks, captions and clean pacing.</p></div>
+        <div><h3>YouTube videos</h3><p>Long-form cuts with sound cleanup, b-roll, titles and chapters that keep the viewer engaged.</p></div>
+        <div><h3>Motion graphics and subtitles</h3><p>Animated key points, lower thirds and accurate Bangla and English captions timed to your audio.</p></div>
+        <div><h3>Agency and brand promos</h3><p>Polished promo videos for study-abroad agencies, law firms and local businesses.</p></div>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Send your footage</h3><p>Share raw clips, audio and any brand assets, plus a reference video if you have one.</p></li>
+        <li><h3>Approve the plan</h3><p>You get a short outline of the structure and style before any editing starts.</p></li>
+        <li><h3>Review the first cut</h3><p>A full draft arrives with timing and text in place so you can give clear notes.</p></li>
+        <li><h3>Revise and deliver</h3><p>I apply your changes and send the final file in the format each platform needs.</p></li>
+      </ol>
+    </section>
+
+    <section id="work">
+      <h2>Portfolio</h2>
+      <p class="sub">Pick a category and select a video to watch it.</p>
+      <div class="tabs" id="wtabs" role="group" aria-label="Portfolio categories"></div>
+      <div class="admin" id="wadmin"></div>
+      <div class="work" id="wgrid" aria-live="polite"></div>
+      <dialog id="player" aria-label="Video player">
+        <div class="ph"><h3 id="ptitle"></h3><button class="btn line" type="button" id="pclose">Close</button></div>
+        <iframe class="pf" id="pframe" title="Video" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        <a class="po" id="popen" href="#" target="_blank" rel="noopener">Open in Google Drive</a>
+      </dialog>
+    </section>
+
+    <section id="brief">
+      <h2>Tell me about your video</h2>
+      <p class="sub">Choose a few details and your email app opens with a ready-to-send message.</p>
+      <div class="brief">
+        <div><label for="type">Video type</label><select id="type"><option>Short-form reel</option><option>YouTube video</option><option>Motion graphics and subtitles</option><option>Agency or brand promo</option></select></div>
+        <div><label for="len">Length</label><select id="len"><option>Under 30 seconds</option><option>30–60 seconds</option><option>1–5 minutes</option><option>5+ minutes</option></select></div>
+        <div><label for="lang">Language</label><select id="lang"><option>Bangla</option><option>English</option><option>Bangla and English</option></select></div>
+        <div><label for="name">Your name</label><input id="name" type="text" autocomplete="name"></div>
+        <div><button class="btn fill" id="send" type="button">Send brief</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="yr"></span> Raiyan Edits</span><span>Based in Bangladesh · Working with clients worldwide</span></footer>
+</div>
+
+<script>
+// Replace with your real email address.
+const EMAIL = "hello@example.com";
+const wave = document.getElementById("wave");
+for(let i=0;i<90;i++){const b=document.createElement("i");b.style.height=(18+Math.abs(Math.sin(i*.7)*Math.cos(i*.23))*80)+"%";wave.appendChild(b)}
+document.getElementById("send").onclick = () => {
+  const v = id => document.getElementById(id).value;
+  const body = `Hi, I'd like a quote.\n\nVideo type: ${v("type")}\nLength: ${v("len")}\nLanguage: ${v("lang")}\n\nName: ${v("name")}`;
+  location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("Video editing quote")}&body=${encodeURIComponent(body)}`;
+};
+// Add your videos here. Under each section, paste one line per video:
+// {title:"Video name", url:"https://drive.google.com/file/d/FILE_ID/view", ratio:"h"}   (ratio: "h" = wide, "v" = vertical)
+const PORTFOLIO = {
+  "Agency": [],
+  "Documentary": [],
+  "Own content": [],
+  "UGC": []
+};
+// Drive folder IDs. Each folder must be shared as "Anyone with the link can view".
+const FOLDERS = {
+  "Agency": "1IgFoKT31kqsVO9xt6FiuB14O3QapsSdt",
+  "Documentary": "1Yxw5Zffz8bxD5ooNRMun58wKcCScyNWL",
+  "Own content": "1VkSQUtvhJp3jBWBm947niCSpNvph2304",
+  "UGC": "1OepxUN_I6GYUexyHNXS-Wxj7Otg2wqMm"
+};
+const COLORS = ["var(--violet)","var(--orange)","var(--teal)","var(--gold)"];
+const tabs = document.getElementById("wtabs"), grid = document.getElementById("wgrid"), dlg = document.getElementById("player");
+let cur = Object.keys(PORTFOLIO)[0];
+let owner = false;
+const fileId = u => { const m = u.match(/\/d\/([\w-]+)/) || u.match(/[?&]id=([\w-]+)/); return m ? m[1] : ""; };
+function drawWork(){
+  const adm = document.getElementById("wadmin"); adm.innerHTML = "";
+  if(owner && FOLDERS[cur]){
+    const u = document.createElement("a"); u.className = "btn fill"; u.target = "_blank"; u.rel = "noopener";
+    u.href = "https://drive.google.com/drive/folders/" + FOLDERS[cur]; u.textContent = "Upload a new video to " + cur;
+    const n = document.createElement("p"); n.className = "empty";
+    n.textContent = "Drop the file into the Drive folder that opens, then refresh this page. It shows up in the grid below. Only you see this button.";
+    adm.appendChild(u); adm.appendChild(n);
+  }
+  tabs.innerHTML = "";
+  Object.keys(PORTFOLIO).forEach(k => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = k;
+    b.setAttribute("aria-pressed", String(k === cur));
+    b.onclick = () => { cur = k; drawWork(); };
+    tabs.appendChild(b);
+  });
+  grid.innerHTML = "";
+  const vids = PORTFOLIO[cur];
+  const folderId = FOLDERS[cur];
+  if(folderId){
+    const f = document.createElement("iframe"); f.className = "folder"; f.title = cur + " videos";
+    f.src = "https://drive.google.com/embeddedfolderview?id=" + folderId + "#grid"; grid.appendChild(f);
+    const a = document.createElement("a"); a.className = "po"; a.target = "_blank"; a.rel = "noopener";
+    a.href = "https://drive.google.com/drive/folders/" + folderId; a.textContent = "Open the " + cur + " folder in Google Drive"; grid.appendChild(a);
+  }
+  if(!vids.length){
+    if(!folderId){ const p = document.createElement("p"); p.className = "empty"; p.textContent = "Videos for this section are coming soon."; grid.appendChild(p); }
+    return;
+  }
+  vids.forEach((v, i) => {
+    const b = document.createElement("button"); b.type = "button";
+    b.className = "frame " + (v.ratio === "v" ? "v" : "h");
+    b.style.background = COLORS[i % 4]; b.style.color = i % 4 === 0 ? "#fff" : "#14102B";
+    const t = document.createElement("div"); t.textContent = v.title; b.appendChild(t);
+    const pl = document.createElement("span"); pl.className = "play"; pl.textContent = "▶"; pl.setAttribute("aria-hidden", "true"); b.appendChild(pl);
+    b.onclick = () => {
+      const id = fileId(v.url);
+      document.getElementById("ptitle").textContent = v.title;
+      document.getElementById("pframe").src = id ? `https://drive.google.com/file/d/${id}/preview` : "";
+      document.getElementById("popen").href = v.url;
+      dlg.showModal();
+    };
+    grid.appendChild(b);
+  });
+}
+document.getElementById("pclose").onclick = () => dlg.close();
+dlg.addEventListener("close", () => { document.getElementById("pframe").src = ""; });
+drawWork();
+(async () => {
+  try {
+    if(typeof claude === "undefined") return;
+    const user = await claude.use("user");
+    if(user && await user.isOwner()){ owner = true; drawWork(); }
+  } catch(e){}
+})();
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
